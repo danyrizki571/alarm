@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>alarm</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="container">
+        <div id="clock">
+            <div id="time">
+                <h1 id="date"></h1>
+            </div>
+            <button id="stop-alarm">stop alarm</button>
+        </div>
+
+        <div id="setAlarm">
+            <div class="set-time">
+                <select>
+                    <option value="setHour">Hour</option>
+                </select>
+            </div>
+
+            <div class="set-time">
+                <select>
+                    <option value="setMinute">Minute</option>
+                </select>
+            </div>
+
+            <div class="set-time">
+                <select>
+                    <option value="setSecond">Second</option>
+                </select>
+            </div>
+<!-- 
+            <div class="set-time">
+                <select>
+                    <option id="setPeriod">AM/PM</option>
+                </select>
+            </div> -->
+
+            <div class="set-time">
+                <button class="alarm-button">set alarm</button>
+            </div>
+        </div>      
+
+        <h3 style="text-align: center; font-size: 35px;">alarms</h3>
+        <div id="AlarmList"></div>
+
+        
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
